@@ -1,5 +1,7 @@
 # Certificate Detector
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fcertificate-detector-181717?style=flat-square&logo=github)](https://github.com/kalyan870/certificate-detector) [![Primary language](https://img.shields.io/badge/Primary%20language-HTML-2563eb?style=flat-square)](https://github.com/kalyan870/certificate-detector) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://kalyan870.github.io/certificate-detector/)
+
 <p align="center"><strong>A project space for building tools that inspect certificate documents and identify useful information.</strong></p>
 
 ## Project status
